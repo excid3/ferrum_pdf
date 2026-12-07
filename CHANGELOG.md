@@ -1,5 +1,7 @@
 ### Unreleased
 
+### 3.2.2
+
 * Allow Ferrum 1.0 #175
 
 ### 3.2.1
