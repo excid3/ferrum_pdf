@@ -19,5 +19,5 @@ Gem::Specification.new do |spec|
   end
 
   spec.add_dependency "actionpack", ">= 6.0.0"
-  spec.add_dependency "ferrum", "~> 0.15"
+  spec.add_dependency "ferrum", ">= 0.15", "< 2.0"
 end
